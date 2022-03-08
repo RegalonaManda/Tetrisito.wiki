@@ -14,4 +14,9 @@ The game doesn't have any levels, but reaching a certain amount of points increa
 
 # Controls
 
-como se hacen las tablas
+asi 
+
+| Syntax | Description |
+| ----------- | ----------- |
+| Header | Title |
+| Paragraph | Text |
