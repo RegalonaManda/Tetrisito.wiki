@@ -10,7 +10,9 @@
 
 ## **Genre**
                                   
-Tetris is a puzzle game in which blocks varying in shape but always composed of four squares, known as tetrominoes, fall down onto the play field as you move and rotate them, in order to fill in rows of the squares, which gives you points. The objective of the game is to get as many points possible before the play field fills with the tetrominoes.
+Tetris is a puzzle game in which blocks varying in shape but always composed of four squares, known as tetrominoes, fall down onto the play field as you move and rotate them so that they make complete rows, which clears the row of blocks and gives you points.
+
+The objective of the game is to get as many points possible before the play field fills with the tetrominoes.
 
 ![Loss in Tetris](https://miro.medium.com/max/1400/1*QiGfFt_WpfKPtTXxHfgQGA.jpeg)
 
@@ -18,6 +20,7 @@ Tetris is a puzzle game in which blocks varying in shape but always composed of 
 
 ## **Technical Profile**
 
+Before Minecraft and GTA V, Tetris was the most sold game ever, and even now it remains the most ported game of all time. So really you could choose any device to base the technical profile off of, but we will use 
 
 
 ## **History**
