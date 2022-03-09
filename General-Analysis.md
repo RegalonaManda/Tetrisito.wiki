@@ -10,7 +10,11 @@
 
 ## **Genre**
                                   
-Tetris is a puzzle game in which blocks varying in shape, but always 
+Tetris is a puzzle game in which blocks varying in shape but always composed of four squares, known as tetrominoes, fall down onto the play field as you move and rotate them, in order to fill in rows of the squares, which gives you points. The objective of the game is to get as many points possible before the play field fills with the tetrominoes.
+
+![Loss in Tetris](https://miro.medium.com/max/1400/1*QiGfFt_WpfKPtTXxHfgQGA.jpeg)
+
+
 
 ## **Technical Profile**
 
