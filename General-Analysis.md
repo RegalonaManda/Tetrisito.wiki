@@ -20,7 +20,9 @@ The objective of the game is to get as many points possible before the play fiel
 
 ## **Technical Profile**
 
-Before Minecraft and GTA V, Tetris was the most sold game ever, and even now it remains the most ported game of all time. So really you could choose any device to base the technical profile off of, but we will use 
+Before Minecraft and GTA V, Tetris was the most sold game ever, and even now it remains the most ported game of all time. So really you could choose any device to base the technical profile off of, but we will use the specifications of the computer it was programmed on, the Elektronika 60 from 1978.
+
+
 
 
 ## **History**
